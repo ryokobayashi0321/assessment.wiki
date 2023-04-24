@@ -5,3 +5,6 @@
 
 ### 制約事項
 Chromeでしか動作しません。
+
+### 診断結果
+[こちら](https://gist.github.com/ryokobayashi0321/a120db816defaa798192c904b4dcc304)
